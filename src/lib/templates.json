@@ -1,0 +1,40 @@
+[
+  {
+    "id": "baseline",
+    "title": "AI transparency baseline",
+    "description": "Core public disclosures for any AI product or model.",
+    "requirements": [
+      "Publishes a model card or system card that names the model, its developer and its intended uses",
+      "Publishes a statement of the data sources used to train or fine-tune the model, at least at category level",
+      "Publishes known limitations and uses the model is not meant for",
+      "Publishes a way to report safety problems or harmful outputs, with a named contact or form",
+      "Publishes an acceptable use policy or usage policy",
+      "States when and how users are told they are interacting with an AI system"
+    ]
+  },
+  {
+    "id": "open-weights",
+    "title": "Open-weights release checklist",
+    "description": "What a developer should publish alongside released model weights.",
+    "requirements": [
+      "Names the license the weights are released under",
+      "Links to where the weights can be downloaded",
+      "Publishes evaluation results with the benchmarks and settings used",
+      "Documents the hardware and software needed to run the model",
+      "Publishes release notes or a changelog for each model version",
+      "Lists the risks and misuse cases the developer tested for"
+    ]
+  },
+  {
+    "id": "agents",
+    "title": "AI agent disclosure",
+    "description": "What an AI agent that acts for users should make public.",
+    "requirements": [
+      "States which actions the agent can take on a user's behalf",
+      "Explains what permissions and data the agent can access",
+      "Describes how a user can stop the agent or undo its actions",
+      "Publishes how agent activity is logged and how long logs are kept",
+      "Provides a contact for reporting agent misbehavior"
+    ]
+  }
+]
